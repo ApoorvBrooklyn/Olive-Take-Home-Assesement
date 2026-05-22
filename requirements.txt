@@ -1,0 +1,23 @@
+# Core
+gradio>=4.44.0
+python-dotenv>=1.0.0
+
+# OSS model — HuggingFace
+huggingface_hub>=0.24.0
+transformers>=4.45.0     # only needed for local inference (OSS_USE_API=false)
+torch>=2.1.0             # only needed for local inference
+
+# Frontier model providers (install only what you need)
+google-generativeai>=0.7.0   # Gemini (default, free tier)
+anthropic>=0.34.0            # Claude (optional)
+groq>=0.11.0                 # Groq/Llama (optional, free)
+
+# Tools
+wikipedia>=1.4.0
+
+# Observability + Evaluation
+plotly>=5.18.0
+pandas>=2.0.0
+
+# Dev / testing
+pytest>=7.0.0
